@@ -168,11 +168,30 @@ export default function Home() {
               ITを導入すること自体を目的にせず、その方に合った次の一歩を考え、
               必要な仕組みづくりまでサポートします。
             </p>
-            <div className="flex flex-wrap items-center gap-2 pt-2">
+            <div className="flex flex-col items-center gap-2 pt-2 md:flex-row md:flex-wrap">
               {steps.map((step, index) => (
-                <div key={step} className="flex items-center gap-2">
-                  {index > 0 && <span aria-hidden="true" className="text-xs text-slate-300">→</span>}
-                  <span className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs text-blue-700">
+                <div
+                  key={step}
+                  className="flex flex-col items-center gap-2 md:flex-row"
+                >
+                  {index > 0 && (
+                    <>
+                      <span
+                        aria-hidden="true"
+                        className="text-xs text-slate-300 md:hidden"
+                      >
+                        ↓
+                      </span>
+                      <span
+                        aria-hidden="true"
+                        className="hidden text-xs text-slate-300 md:inline"
+                      >
+                        →
+                      </span>
+                    </>
+                  )}
+
+                  <span className="whitespace-nowrap rounded-full border border-blue-100 bg-blue-50 px-4 py-2 text-xs font-medium text-blue-700">
                     {step}
                   </span>
                 </div>
