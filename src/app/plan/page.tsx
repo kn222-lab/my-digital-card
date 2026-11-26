@@ -104,7 +104,9 @@ export default function PlanPage() {
           className="space-y-5"
         >
           <p className="text-xs font-bold tracking-widest text-blue-600">REframe / SERVICE</p>
-          <h1 className="text-3xl font-black tracking-tight md:text-4xl">サービス</h1>
+          <h1 className="text-3xl font-black tracking-tight md:text-4xl">サービス
+            <span className="ml-2 text-blue-600">/</span>
+          </h1>
           <h2 className="text-xl font-bold leading-relaxed text-slate-800 md:text-2xl">
             ホームページ制作も、日々の業務の困りごとも。
           </h2>
